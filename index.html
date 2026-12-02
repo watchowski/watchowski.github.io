@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Johannes Leung — QA Engineer &amp; Mobile Testing Specialist</title>
+<title>Johannes Leung — AI &amp; Automation Engineer</title>
 <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" href="favicon.png">
-<meta name="description" content="Portfolio of Johannes Leung, QA Engineer and Mobile Testing Specialist based in Brasil, specialising in iOS and Android testing.">
+<meta name="description" content="Portfolio of Johannes Leung, AI &amp; Automation Engineer based in Brasil: LLM agents, MCP servers and test automation, with 4+ years in mobile software quality.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -461,6 +461,8 @@
 
   .project-desc { font-size: 14px; color: var(--ink-muted); line-height: 1.75; flex: 1; }
   .project-tags { display: flex; gap: 8px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+  .project-link { font-size: 13px; font-weight: 500; color: var(--accent-dark); text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
+  .project-link:hover, .project-link:focus-visible { color: var(--accent); }
 
   /* CONTACT */
   #contact { display: block; }
@@ -662,7 +664,7 @@
       <span class="stat-label" data-i18n="stat1"></span>
     </div>
     <div class="stat-row">
-      <span class="stat-num" aria-label="iOS and Android">iOS<br><span style="font-size:18px">Android</span></span>
+      <span class="stat-num" aria-label="MCP">MCP</span>
       <span class="stat-label" data-i18n="stat2"></span>
     </div>
     <div class="stat-row">
@@ -670,7 +672,7 @@
       <span class="stat-label" data-i18n="stat3"></span>
     </div>
     <div class="stat-row">
-      <span class="stat-num" aria-label="AI-assisted testing">AI ✦</span>
+      <span class="stat-num" aria-label="AI agents">AI ✦</span>
       <span class="stat-label" data-i18n="stat4"></span>
     </div>
   </div>
@@ -688,6 +690,28 @@
     <p class="reveal" data-i18n="about_p3"></p>
   </div>
   <div class="about-aside reveal">
+    <div class="tag-group">
+      <p class="tag-group-label" id="tags-ai" data-i18n="tags_ai_label"></p>
+      <ul class="tags" aria-labelledby="tags-ai" role="list">
+        <li class="tag accent">LLM Agents</li>
+        <li class="tag accent">Model Context Protocol</li>
+        <li class="tag accent">Claude Code</li>
+        <li class="tag accent">Ollama / llama.cpp</li>
+        <li class="tag accent" data-i18n="tag_context_eng"></li>
+        <li class="tag accent">MediaPipe / ML Kit</li>
+      </ul>
+    </div>
+    <div class="tag-group">
+      <p class="tag-group-label" id="tags-code" data-i18n="tags_code_label"></p>
+      <ul class="tags" aria-labelledby="tags-code" role="list">
+        <li class="tag">TypeScript</li>
+        <li class="tag">JavaScript (Node.js)</li>
+        <li class="tag">Python</li>
+        <li class="tag">Kotlin</li>
+        <li class="tag">REST APIs</li>
+        <li class="tag">Vercel · E2B</li>
+      </ul>
+    </div>
     <div class="tag-group">
       <p class="tag-group-label" id="tags-mobile" data-i18n="tags_mobile_label"></p>
       <ul class="tags" aria-labelledby="tags-mobile" role="list">
@@ -819,6 +843,39 @@
     <h2 id="skills-heading" data-i18n="skills_heading"></h2>
   </div>
   <div class="skills-grid reveal">
+    <article class="skill-card" aria-labelledby="skill-ai">
+      <div class="skill-icon" aria-hidden="true">🤖</div>
+      <h3 class="skill-name" id="skill-ai" data-i18n="sk4_name"></h3>
+      <ul class="skill-list">
+        <li data-i18n="sk4_li1"></li>
+        <li data-i18n="sk4_li2"></li>
+        <li data-i18n="sk4_li3"></li>
+        <li data-i18n="sk4_li4"></li>
+        <li data-i18n="sk4_li5"></li>
+      </ul>
+    </article>
+    <article class="skill-card" aria-labelledby="skill-code">
+      <div class="skill-icon" aria-hidden="true">💻</div>
+      <h3 class="skill-name" id="skill-code" data-i18n="sk2_name"></h3>
+      <ul class="skill-list">
+        <li>TypeScript · JavaScript (Node.js)</li>
+        <li>Python · Kotlin · PowerShell</li>
+        <li data-i18n="sk2_li3"></li>
+        <li>Vercel · E2B · GitHub Actions</li>
+        <li>Git / GitHub · Azure DevOps</li>
+      </ul>
+    </article>
+    <article class="skill-card" aria-labelledby="skill-auto">
+      <div class="skill-icon" aria-hidden="true">⚙️</div>
+      <h3 class="skill-name" id="skill-auto" data-i18n="sk3_name"></h3>
+      <ul class="skill-list">
+        <li>Maestro (React Native)</li>
+        <li>Playwright · Jest</li>
+        <li>Postman · Charles Proxy</li>
+        <li>Jira · TestRail</li>
+        <li data-i18n="sk3_li5"></li>
+      </ul>
+    </article>
     <article class="skill-card" aria-labelledby="skill-mobile">
       <div class="skill-icon" aria-hidden="true">📱</div>
       <h3 class="skill-name" id="skill-mobile" data-i18n="sk1_name"></h3>
@@ -828,39 +885,6 @@
         <li>TestFlight</li>
         <li>ADB / App sideloading</li>
         <li data-i18n="sk1_li5"></li>
-      </ul>
-    </article>
-    <article class="skill-card" aria-labelledby="skill-testmgmt">
-      <div class="skill-icon" aria-hidden="true">🔬</div>
-      <h3 class="skill-name" id="skill-testmgmt" data-i18n="sk2_name"></h3>
-      <ul class="skill-list">
-        <li>JIRA</li>
-        <li>TestRail</li>
-        <li>Azure DevOps</li>
-        <li data-i18n="sk2_li4"></li>
-        <li data-i18n="sk2_li5"></li>
-      </ul>
-    </article>
-    <article class="skill-card" aria-labelledby="skill-auto">
-      <div class="skill-icon" aria-hidden="true">⚙️</div>
-      <h3 class="skill-name" id="skill-auto" data-i18n="sk3_name"></h3>
-      <ul class="skill-list">
-        <li>TypeScript</li>
-        <li>Maestro (React Native)</li>
-        <li>Postman</li>
-        <li>Charles Proxy</li>
-        <li>CI/CD pipelines</li>
-      </ul>
-    </article>
-    <article class="skill-card" aria-labelledby="skill-ai">
-      <div class="skill-icon" aria-hidden="true">🤖</div>
-      <h3 class="skill-name" id="skill-ai" data-i18n="sk4_name"></h3>
-      <ul class="skill-list">
-        <li>Jira + TestRail + Maestro MCP</li>
-        <li data-i18n="sk4_li2"></li>
-        <li data-i18n="sk4_li3"></li>
-        <li data-i18n="sk4_li4"></li>
-        <li data-i18n="sk4_li5"></li>
       </ul>
     </article>
     <article class="skill-card" aria-labelledby="skill-a11y">
@@ -909,8 +933,9 @@
       <h3 class="project-title" id="proj2-title" data-i18n="proj2_title"></h3>
       <p class="project-desc" data-i18n="proj2_desc"></p>
       <ul class="project-tags" aria-label="Technologies" role="list">
-        <li class="tag">TestFlight</li><li class="tag">ADB</li>
-        <li class="tag">TypeScript</li><li class="tag">JIRA</li>
+        <li class="tag">Node.js</li><li class="tag">Vercel</li>
+        <li class="tag">E2B</li><li class="tag">Claude Code</li>
+        <li class="tag">MCP</li><li class="tag">GitHub Actions</li>
       </ul>
     </article>
     <article class="project-card" aria-labelledby="proj3-title">
@@ -918,9 +943,8 @@
       <h3 class="project-title" id="proj3-title" data-i18n="proj3_title"></h3>
       <p class="project-desc" data-i18n="proj3_desc"></p>
       <ul class="project-tags" aria-label="Technologies" role="list">
-        <li class="tag">iOS Accessibility</li>
-        <li class="tag">Android Accessibility</li>
-        <li class="tag">UX Quality</li>
+        <li class="tag">Python</li><li class="tag">TypeScript</li>
+        <li class="tag">Ollama</li><li class="tag">llama.cpp</li>
       </ul>
     </article>
     <article class="project-card" aria-labelledby="proj4-title">
@@ -928,10 +952,29 @@
       <h3 class="project-title" id="proj4-title" data-i18n="proj4_title"></h3>
       <p class="project-desc" data-i18n="proj4_desc"></p>
       <ul class="project-tags" aria-label="Technologies" role="list">
-        <li class="tag">JIRA</li>
-        <li class="tag" data-i18n="tag_performance"></li>
-        <li class="tag" data-i18n="proj4_tag3"></li>
+        <li class="tag">TypeScript</li><li class="tag">MCP</li>
+        <li class="tag">REST API</li><li class="tag">npm</li>
       </ul>
+      <a class="project-link" href="https://github.com/watchowski/testrail-mcp-server" target="_blank" rel="noopener noreferrer" data-i18n="proj_link_code"></a>
+    </article>
+    <article class="project-card" aria-labelledby="proj5-title">
+      <span class="project-type" data-i18n="proj5_type"></span>
+      <h3 class="project-title" id="proj5-title" data-i18n="proj5_title"></h3>
+      <p class="project-desc" data-i18n="proj5_desc"></p>
+      <ul class="project-tags" aria-label="Technologies" role="list">
+        <li class="tag">Kotlin</li><li class="tag">CameraX</li>
+        <li class="tag">MediaPipe</li><li class="tag">ML Kit</li>
+      </ul>
+    </article>
+    <article class="project-card" aria-labelledby="proj6-title">
+      <span class="project-type" data-i18n="proj6_type"></span>
+      <h3 class="project-title" id="proj6-title" data-i18n="proj6_title"></h3>
+      <p class="project-desc" data-i18n="proj6_desc"></p>
+      <ul class="project-tags" aria-label="Technologies" role="list">
+        <li class="tag">TypeScript</li><li class="tag">PowerShell</li>
+        <li class="tag">Python</li><li class="tag">CUDA</li>
+      </ul>
+      <a class="project-link" href="https://github.com/watchowski/harness" target="_blank" rel="noopener noreferrer" data-i18n="proj_link_harness"></a>
     </article>
   </div>
 </section>
@@ -953,6 +996,11 @@
          class="contact-linkedin" aria-label="LinkedIn profile (opens in new tab)">
         <span class="contact-mailto-icon" aria-hidden="true">in</span>
         <span>linkedin.com/in/johannesleung</span>
+      </a>
+      <a href="https://github.com/watchowski" target="_blank" rel="noopener noreferrer"
+         class="contact-linkedin" aria-label="GitHub profile (opens in new tab)">
+        <span class="contact-mailto-icon" aria-hidden="true">gh</span>
+        <span>github.com/watchowski</span>
       </a>
     </div>
     <p class="contact-location">
@@ -982,21 +1030,24 @@ const i18n = {
     nav_contact: "Contact",
 
     hero_eyebrow: "Open to opportunities · Brasil / Remote (LATAM)",
-    hero_desc: "QA Engineer & Mobile Testing Specialist with 4+ years ensuring iOS and Android applications ship with confidence. I bring a user-first perspective to every release — built from years in customer support before moving into quality.",
+    hero_desc: "AI & Automation Engineer building LLM agents, MCP servers and automated workflows that solve real business problems. 4+ years in mobile software quality taught me the part most AI projects skip: making sure it actually works.",
     hero_cta_projects: "View Projects",
     hero_cta_contact: "Get in Touch",
 
-    stat1: "Years in software quality assurance",
-    stat2: "Native & React Native mobile specialist",
-    stat3: "Years in tech — Help Desk through QA Lead",
-    stat4: "AI-assisted testing via Jira, TestRail & Maestro MCP",
+    stat1: "Years in software quality & automation",
+    stat2: "Open-source TestRail MCP server, published on npm",
+    stat3: "Years in tech — Help Desk through QA Engineer",
+    stat4: "LLM agents and workflows, at work and in personal projects",
 
     about_title_main: "About",
     about_title_em: "me",
-    about_p1: "<strong>Hi — I'm Johannes,</strong> a QA Engineer based in Brasil specialising in mobile application testing for iOS and Android. Over the last 4+ years I've been at the core of mobile release cycles — from writing test plans to managing pre-release builds via TestFlight and ADB.",
-    about_p2: "My background in customer support and Help Desk gives me something most QA engineers don't have: I instinctively test from the user's perspective first. I've covered native iOS, native Android and React Native apps, led accessibility testing initiatives, and contributed to automation frameworks using TypeScript and Maestro.",
-    about_p3: "More recently, I've been pioneering AI-assisted testing workflows — connecting Jira, TestRail and Maestro via MCP to automate test case generation and build smarter automation coverage without losing precision in manual verification.",
+    about_p1: "<strong>Hi — I'm Johannes,</strong> an AI & Automation Engineer based in Brasil. At DTI Digital I work as a QA Engineer on native iOS, Android and React Native apps for U.S. clients, owning weekly release cycles and contributing to a TypeScript automation framework.",
+    about_p2: "There I designed an LLM-assisted QA workflow that connects Jira, TestRail and Maestro through the Model Context Protocol. It turns ticket context into structured test cases at sprint start, and the whole QA team now uses it. I open-sourced the TestRail MCP server behind it.",
+    about_p3: "Outside work I build AI products end to end: a Slack agent that runs Claude Code in cloud sandboxes, an LLM job-matching platform with local and cloud models, and Android apps with on-device computer vision. My background in support and QA means I build with the user and with verification in mind — and I enjoy helping teammates adopt AI in their own work.",
 
+    tags_ai_label: "AI & LLM",
+    tags_code_label: "Programming & cloud",
+    tag_context_eng: "Prompt & Context Engineering",
     tags_mobile_label: "Mobile platforms",
     tags_testing_label: "Testing types",
     tags_methods_label: "Methodologies",
@@ -1014,7 +1065,7 @@ const i18n = {
 
     exp_heading: "Work <em>experience</em>",
     exp1_date: "Sep 2022 – Present",
-    exp1_role: "QA Analyst",
+    exp1_role: "QA Engineer",
     exp1_desc: "Responsible for mobile QA across native iOS, Android and React Native applications — covering the full cycle from test planning through to weekly feature releases.",
     exp1_li1: "Extensive manual testing across iOS and Android devices, ensuring performance, functionality and cross-platform consistency",
     exp1_li2: "Managed end-to-end weekly release cycles including pre-release distribution via TestFlight and ADB",
@@ -1044,15 +1095,16 @@ const i18n = {
     skills_heading: "Skills & <em>tools</em>",
     sk1_name: "Mobile Testing",
     sk1_li5: "Mobile release management",
-    sk2_name: "Test Management",
-    sk2_li4: "Defect tracking & triage",
-    sk2_li5: "Stakeholder reporting",
-    sk3_name: "Automation & API",
-    sk4_name: "AI-Assisted Testing",
-    sk4_li2: "AI test case generation",
-    sk4_li3: "Automation framework design",
-    sk4_li4: "Release efficiency workflows",
-    sk4_li5: "Expanded test coverage",
+    sk2_name: "Programming & Cloud",
+    sk2_li3: "REST API design & integration",
+    sk3_name: "Automation & Testing",
+    sk3_li5: "Verification loops for AI agents",
+    sk4_name: "AI & LLM Engineering",
+    sk4_li1: "LLM agents & agentic workflows",
+    sk4_li2: "MCP servers & tool integration",
+    sk4_li3: "Prompt & context engineering",
+    sk4_li4: "Local & cloud models (Ollama, llama.cpp, Claude)",
+    sk4_li5: "On-device ML (MediaPipe, ML Kit)",
     sk5_name: "Accessibility & UX",
     sk5_li1: "Accessibility standards compliance",
     sk5_li2: "Screen reader testing",
@@ -1066,22 +1118,29 @@ const i18n = {
     sk6_li5: "Defect management",
 
     proj_heading: "Selected <em>work</em>",
-    proj1_type: "AI-Assisted Testing · DTI Digital",
-    proj1_title: "AI-Powered Test Automation Pipeline",
-    proj1_desc: "Designed an innovative AI-assisted testing process integrating Jira, TestRail and Maestro via MCP. The system generates AI-assisted test cases and powers a React Native automation framework for both iOS and Android — significantly expanding coverage and accelerating release cycles at DTI Digital.",
-    proj2_type: "Mobile QA · DTI Digital",
-    proj2_title: "Weekly Mobile Release Framework",
-    proj2_desc: "Owned end-to-end quality for weekly feature releases across native iOS, Android and React Native apps. Built a repeatable release testing process including pre-release distribution via TestFlight and ADB, full regression coverage, and cross-device validation — ensuring smooth, defect-free launches every sprint.",
-    proj3_type: "Accessibility Initiative · DTI Digital",
-    proj3_title: "Mobile Accessibility Testing Program",
-    proj3_desc: "Spearheaded an accessibility testing program for mobile applications, establishing standards, processes and tooling that ensured compliance and meaningfully improved the experience for users relying on assistive technologies across iOS and Android.",
-    proj4_type: "QA Foundation · Smarket Solutions",
-    proj4_title: "Building QA Practice from Scratch",
-    proj4_desc: "Transitioned from support to lead QA for a complex retail management platform — building the entire practice from the ground up. Established testing protocols, an isolated test environment, integrated JIRA with support ticketing, and introduced performance testing that caught critical bottlenecks before customers ever saw them.",
-    proj4_tag3: "Test Environment",
+    proj1_type: "AI Workflow · DTI Digital",
+    proj1_title: "LLM-Assisted QA Pipeline",
+    proj1_desc: "Connected Jira, TestRail and Maestro to an LLM through MCP. At sprint start it turns ticket context into structured test cases and drives a React Native automation framework for iOS and Android. Adopted by the full QA team, it cut the time needed to reach coverage each release.",
+    proj2_type: "AI Agent · Personal project",
+    proj2_title: "Botimoli — Slack AI Agent",
+    proj2_desc: "Mention the bot in Slack and a serverless function starts an isolated cloud sandbox running a coding agent, then posts live progress and the answer in the thread. It has MCP tools, a headless browser, a database, Git-backed memory per channel, scheduled jobs, and a merge gate that runs lint, type checks, tests and a leaked-key scan before code ships.",
+    proj3_type: "LLM App · Personal project",
+    proj3_title: "TrampaAI — Job Matching & CV Tailoring",
+    proj3_desc: "Self-hosted app that collects job listings, extracts and structures CV data from PDFs, scores each listing against a profile with local or cloud LLMs, and generates tailored .docx CVs. Built with factuality in mind: generated content is traced back to source evidence, backed by 700+ automated tests.",
+    proj4_type: "Open Source · npm",
+    proj4_title: "TestRail MCP Server",
+    proj4_desc: "A Model Context Protocol server that gives AI assistants full access to TestRail — projects, test cases, runs and results — by wrapping its REST API as MCP tools. Installable with npx; the foundation of the DTI workflow.",
+    proj5_type: "On-device ML · Android",
+    proj5_title: "Sleep Alert — Drowsiness Detection",
+    proj5_desc: "Android app that watches the driver's eyes through the front camera and sounds an alarm if they stay closed. MediaPipe Face Landmarker measures eye openness fully on the phone, with ML Kit as fallback, and a calibration → monitoring → alert state machine tuned to limit false alarms.",
+    proj6_type: "Agent Tooling",
+    proj6_title: "Agent Harness, Factory Loop & Voice AI",
+    proj6_desc: "pi-factory runs a coding agent through a spec → plan → build → review → verify → report loop. Claude Code Harness installs hooks, specialist sub-agents and commands that enforce agentic-coding practices. A Python desktop app runs HuBERT/ContentVec speech models on CUDA for real-time voice conversion.",
+    proj_link_code: "View code on GitHub →",
+    proj_link_harness: "View the harness on GitHub →",
 
     contact_heading: "Get in <em>touch</em>",
-    contact_desc: "I'm open to new opportunities in mobile QA, quality engineering, or test automation. Drop me an email or connect on LinkedIn — I'd love to hear from you.",
+    contact_desc: "I'm open to opportunities in AI engineering, automation and quality engineering. Drop me an email or connect on LinkedIn — I'd love to hear from you.",
     contact_label_email: "Email",
     contact_label_location: "Location",
     contact_location_value: "Brasil (LATAM) · Remote-friendly",
@@ -1103,7 +1162,7 @@ const i18n = {
     err_message: "Please enter a message.",
 
     footer_copy: "© 2026 Johannes Leung. All rights reserved.",
-    footer_role: "QA Engineer · Mobile Testing Specialist",
+    footer_role: "AI & Automation Engineer · QA Background",
   },
 
   pt: {
@@ -1116,22 +1175,25 @@ const i18n = {
 
     // Hero — tom direto e confiante, como se apresentando em pessoa
     hero_eyebrow: "Aberto a oportunidades · Brasil / Remoto (LATAM)",
-    hero_desc: "Engenheiro de QA e Especialista em Testes Mobile com mais de 4 anos de experiência garantindo que aplicativos iOS e Android cheguem ao usuário com qualidade. Minha visão de produto vem de quem já esteve do outro lado — anos no suporte ao cliente antes de entrar de vez na área de qualidade.",
+    hero_desc: "Engenheiro de IA e Automação construindo agentes com LLM, servidores MCP e workflows automatizados que resolvem problemas reais de negócio. Mais de 4 anos em qualidade de software mobile me ensinaram a parte que muitos projetos de IA pulam: garantir que funciona de verdade.",
     hero_cta_projects: "Ver Projetos",
     hero_cta_contact: "Fale Comigo",
 
-    stat1: "Anos na área de qualidade de software",
-    stat2: "Especialista em apps nativos e React Native",
-    stat3: "Anos em TI — do suporte técnico ao QA pleno",
-    stat4: "Testes com IA usando Jira, TestRail & Maestro MCP",
+    stat1: "Anos em qualidade de software e automação",
+    stat2: "Servidor MCP open source do TestRail, publicado no npm",
+    stat3: "Anos em TI — do suporte técnico a Engenheiro de QA",
+    stat4: "Agentes e workflows com LLM, no trabalho e em projetos pessoais",
 
     // About — primeira pessoa, fluida, sem calques do inglês
     about_title_main: "Sobre",
     about_title_em: "minha trajetória",
-    about_p1: "<strong>Olá, me chamo Johannes.</strong> Sou Engenheiro de QA baseado no Brasil, com foco em testes de aplicativos mobile para iOS e Android. Nos últimos 4 anos fiz parte do núcleo dos ciclos de entrega mobile — desde a escrita dos planos de teste até o gerenciamento das versões de pré-lançamento via TestFlight e ADB.",
-    about_p2: "Minha passagem pelo suporte ao cliente e pelo Help Desk me deu algo que poucos profissionais de QA têm: o instinto de testar sempre pela ótica de quem usa o produto. Já trabalhei com apps nativos para iOS, Android e React Native, conduzi iniciativas de testes de acessibilidade e colaborei na construção de frameworks de automação com TypeScript e Maestro.",
-    about_p3: "Mais recentemente, tenho trabalhado com fluxos de testes assistidos por IA — integrando Jira, TestRail e Maestro via MCP para automatizar a criação de casos de teste e ampliar a cobertura sem abrir mão da precisão da verificação manual.",
+    about_p1: "<strong>Olá, me chamo Johannes.</strong> Sou Engenheiro de IA e Automação baseado no Brasil. Na DTI Digital atuo como Engenheiro de QA em apps nativos iOS, Android e React Native para clientes americanos, conduzindo os ciclos semanais de entrega e contribuindo para um framework de automação em TypeScript.",
+    about_p2: "Lá criei um workflow de QA assistido por LLM que conecta Jira, TestRail e Maestro via Model Context Protocol. Ele transforma o contexto dos tickets em casos de teste estruturados no início da sprint, e hoje toda a equipe de QA usa. Publiquei como open source o servidor MCP do TestRail por trás dele.",
+    about_p3: "Fora do trabalho construo produtos de IA de ponta a ponta: um agente no Slack que executa o Claude Code em sandboxes na nuvem, uma plataforma de matching de vagas com LLMs locais e na nuvem, e apps Android com visão computacional no dispositivo. Minha base em suporte e QA faz com que eu construa pensando no usuário e na verificação — e gosto de ajudar colegas a adotar IA no dia a dia.",
 
+    tags_ai_label: "IA & LLM",
+    tags_code_label: "Programação & nuvem",
+    tag_context_eng: "Engenharia de Prompt & Contexto",
     tags_mobile_label: "Plataformas mobile",
     tags_testing_label: "Tipos de teste",
     tags_methods_label: "Metodologias",
@@ -1151,7 +1213,7 @@ const i18n = {
 
     // Datas em pt-BR: abreviações corretas (jan, fev, mar, abr, mai, jun, jul, ago, set, out, nov, dez)
     exp1_date: "Set 2022 – Atual",
-    exp1_role: "Analista de QA",
+    exp1_role: "Engenheiro de QA",
     exp1_desc: "Atuei como referência de QA mobile para aplicativos nativos em iOS, Android e React Native — cobrindo o ciclo completo de qualidade, do planejamento dos testes até as entregas semanais de novas funcionalidades.",
     exp1_li1: "Execução intensiva de testes manuais em dispositivos iOS e Android, assegurando desempenho, funcionalidade e consistência entre plataformas",
     exp1_li2: "Gestão completa dos ciclos semanais de entrega, incluindo a distribuição de builds de pré-lançamento via TestFlight e ADB",
@@ -1185,15 +1247,16 @@ const i18n = {
     skills_heading: "Habilidades & <em>ferramentas</em>",
     sk1_name: "Testes Mobile",
     sk1_li5: "Gestão de ciclo de entrega mobile",
-    sk2_name: "Gestão de Testes",
-    sk2_li4: "Rastreamento e triagem de defeitos",
-    sk2_li5: "Relatórios para stakeholders",
-    sk3_name: "Automação & API",
-    sk4_name: "Testes com Inteligência Artificial",
-    sk4_li2: "Geração de casos de teste com IA",
-    sk4_li3: "Estruturação de frameworks de automação",
-    sk4_li4: "Otimização do processo de entrega",
-    sk4_li5: "Expansão da cobertura de testes",
+    sk2_name: "Programação & Nuvem",
+    sk2_li3: "Design e integração de APIs REST",
+    sk3_name: "Automação & Testes",
+    sk3_li5: "Loops de verificação para agentes de IA",
+    sk4_name: "Engenharia de IA & LLM",
+    sk4_li1: "Agentes com LLM & workflows agênticos",
+    sk4_li2: "Servidores MCP & integração de ferramentas",
+    sk4_li3: "Engenharia de prompt e contexto",
+    sk4_li4: "Modelos locais e na nuvem (Ollama, llama.cpp, Claude)",
+    sk4_li5: "ML no dispositivo (MediaPipe, ML Kit)",
     sk5_name: "Acessibilidade & UX",
     sk5_li1: "Conformidade com normas de acessibilidade",
     sk5_li2: "Testes com leitores de tela",
@@ -1207,22 +1270,29 @@ const i18n = {
     sk6_li5: "Gestão e ciclo de vida de defeitos",
 
     proj_heading: "Projetos <em>em destaque</em>",
-    proj1_type: "Testes com IA · DTI Digital",
-    proj1_title: "Pipeline de Automação com Inteligência Artificial",
-    proj1_desc: "Criação de um processo inovador de testes assistidos por IA com integração entre Jira, TestRail e Maestro via MCP. O sistema gera casos de teste automaticamente e sustenta um framework de automação React Native para iOS e Android — ampliando significativamente a cobertura e acelerando os ciclos de entrega na DTI Digital.",
-    proj2_type: "QA Mobile · DTI Digital",
-    proj2_title: "Framework de Entregas Mobile Semanais",
-    proj2_desc: "Responsável pela qualidade de ponta a ponta das entregas semanais de funcionalidades em apps iOS, Android e React Native. Estruturação de um processo de testes repetível com distribuição de builds de pré-lançamento via TestFlight e ADB, cobertura completa de regressão e validação em múltiplos dispositivos — assegurando lançamentos sem falhas a cada sprint.",
-    proj3_type: "Acessibilidade · DTI Digital",
-    proj3_title: "Programa de Testes de Acessibilidade Mobile",
-    proj3_desc: "Condução de um programa de testes de acessibilidade para aplicativos mobile, definindo padrões, processos e ferramentas que garantiram conformidade técnica e melhoraram de forma concreta a experiência de usuários que dependem de tecnologias assistivas no iOS e Android.",
-    proj4_type: "Estruturação de QA · Smarket Solutions",
-    proj4_title: "Construindo o QA do Zero",
-    proj4_desc: "Saí do suporte e assumi a liderança do QA de uma plataforma complexa de gestão de varejo — estruturando toda a área de qualidade desde o início. Criei protocolos de teste, montei um ambiente de testes isolado, integrei o JIRA ao sistema de atendimento e implantei testes de desempenho que identificaram falhas críticas antes de chegarem aos clientes.",
-    proj4_tag3: "Ambiente de Testes",
+    proj1_type: "Workflow de IA · DTI Digital",
+    proj1_title: "Pipeline de QA Assistido por LLM",
+    proj1_desc: "Conectei Jira, TestRail e Maestro a um LLM via MCP. No início da sprint ele transforma o contexto dos tickets em casos de teste estruturados e alimenta um framework de automação React Native para iOS e Android. Adotado por toda a equipe de QA, reduziu o tempo para atingir cobertura a cada release.",
+    proj2_type: "Agente de IA · Projeto pessoal",
+    proj2_title: "Botimoli — Agente de IA no Slack",
+    proj2_desc: "Ao mencionar o bot no Slack, uma função serverless abre uma sandbox isolada na nuvem com um agente de código, que posta o progresso ao vivo e a resposta na thread. Tem ferramentas MCP, navegador headless, banco de dados, memória por canal versionada em Git, tarefas agendadas e um portão de merge que roda lint, checagem de tipos, testes e varredura de chaves vazadas antes do deploy.",
+    proj3_type: "App com LLM · Projeto pessoal",
+    proj3_title: "TrampaAI — Matching de Vagas & CVs",
+    proj3_desc: "App self-hosted que coleta vagas, extrai e estrutura dados de CVs em PDF, pontua cada vaga contra o perfil com LLMs locais ou na nuvem e gera CVs .docx adaptados. Feito com foco em veracidade: o conteúdo gerado é rastreado até a evidência de origem, com mais de 700 testes automatizados.",
+    proj4_type: "Open Source · npm",
+    proj4_title: "TestRail MCP Server",
+    proj4_desc: "Servidor Model Context Protocol que dá a assistentes de IA acesso completo ao TestRail — projetos, casos de teste, execuções e resultados — expondo sua API REST como ferramentas MCP. Instalável via npx; é a base do workflow na DTI.",
+    proj5_type: "ML no dispositivo · Android",
+    proj5_title: "Sleep Alert — Detecção de Sonolência",
+    proj5_desc: "App Android que observa os olhos do motorista pela câmera frontal e dispara um alarme se ficarem fechados. O MediaPipe Face Landmarker mede a abertura dos olhos inteiramente no celular, com ML Kit como alternativa, e uma máquina de estados calibração → monitoramento → alerta ajustada para evitar alarmes falsos.",
+    proj6_type: "Ferramentas para Agentes",
+    proj6_title: "Harness, Loop de Fábrica & IA de Voz",
+    proj6_desc: "O pi-factory conduz um agente de código pelo ciclo spec → plano → build → revisão → verificação → relatório. O Claude Code Harness instala hooks, sub-agentes especialistas e comandos que aplicam boas práticas de codificação agêntica. Um app desktop em Python roda modelos de fala HuBERT/ContentVec em CUDA para conversão de voz em tempo real.",
+    proj_link_code: "Ver código no GitHub →",
+    proj_link_harness: "Ver o harness no GitHub →",
 
     contact_heading: "Entre em <em>contato</em>",
-    contact_desc: "Estou aberto a novas oportunidades em QA mobile, engenharia de qualidade ou automação de testes. Manda um e-mail ou me chama no LinkedIn — vai ser um prazer conversar.",
+    contact_desc: "Estou aberto a oportunidades em engenharia de IA, automação e engenharia de qualidade. Manda um e-mail ou me chama no LinkedIn — vai ser um prazer conversar.",
     contact_label_email: "E-mail",
     contact_label_location: "Localização",
     contact_location_value: "Brasil (LATAM) · Disponível para trabalho remoto",
@@ -1244,7 +1314,7 @@ const i18n = {
     err_message: "Por favor, escreva uma mensagem.",
 
     footer_copy: "© 2026 Johannes Leung. Todos os direitos reservados.",
-    footer_role: "Engenheiro de QA · Especialista em Testes Mobile",
+    footer_role: "Engenheiro de IA & Automação · Base em QA",
   }
 };
 
@@ -1263,8 +1333,8 @@ function applyLang(lang) {
 
   // Update document title
   document.title = lang === 'pt'
-    ? 'Johannes Leung — Engenheiro de QA & Especialista em Testes Mobile'
-    : 'Johannes Leung — QA Engineer & Mobile Testing Specialist';
+    ? 'Johannes Leung — Engenheiro de IA & Automação'
+    : 'Johannes Leung — AI & Automation Engineer';
 
   // Translate all data-i18n elements (innerHTML to support <em> etc.)
   document.querySelectorAll('[data-i18n]').forEach(el => {
